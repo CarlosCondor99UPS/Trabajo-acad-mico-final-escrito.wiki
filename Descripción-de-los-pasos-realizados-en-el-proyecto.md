@@ -11,12 +11,19 @@ Se realizó un diagnóstico de valores nulos en ambos datasets. En el archivo sa
 En el dataset Amazon, fue necesario limpiar las columnas actual_price y discounted_price, ya que contenían símbolos monetarios como ₹ y comas, que impedían el análisis numérico. Se usaron expresiones regulares para convertirlas a float.
 En el dataset de ventas, se creó una nueva columna combinada PERIODO a partir de YEAR_ID y MONTH_ID para analizar tendencias mensuales.
 4.	Consultas y agrupaciones
+
 Se aplicaron operaciones de agrupación (groupby) para:
+
 •	Calcular el total de ventas por línea de producto (PRODUCTLINE)
+
 •	Totalizar ventas por país y por año
+
 •	Evaluar ventas según el tamaño del trato (DEALSIZE)
+
 En el dataset Amazon, también se identificaron las categorías de productos más frecuentes y los productos con mayor descuento.
-5.	Visualizaciones generadas
+
+Visualizaciones generadas
+
 Dataset amazon.db
 •	Top 10 categorías con más productos (barras con índice numérico + leyenda)
 
