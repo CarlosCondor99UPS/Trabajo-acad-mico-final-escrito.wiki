@@ -19,14 +19,20 @@ En el dataset Amazon, también se identificaron las categorías de productos má
 5.	Visualizaciones generadas
 Dataset amazon.db
 •	Top 10 categorías con más productos (barras con índice numérico + leyenda)
+
 •	Relación entre precio real y con descuento (gráfico de dispersión)
+
 •	Distribución de calificaciones (histograma)
+
 
 
 Dataset sales_data_sample.csv
 •	Ventas por línea de producto (gráfico interactivo con Bokeh)
+
 •	Ventas por mes (barras interactivas con colores dinámicos)
+
 •	Ventas por tamaño de trato (barras interactivas)
+
 •	Distribución del precio sugerido (línea interactiva)
 
 
