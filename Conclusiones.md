@@ -4,10 +4,12 @@ El uso de dos datasets provenientes de diferentes fuentes uno en formato CSV y o
 Dataset Amazon (Base SQL)
 1.	Distribución de categorías (Gráfico de barras indexado)
 Se identificó una gran concentración de productos en pocas categorías, lo cual sugiere un sesgo comercial hacia ciertos segmentos. La categoría más repetida superó ampliamente a las demás, reflejando una política de catálogo centrada.
+
 ![image](https://github.com/user-attachments/assets/998e6959-2250-4503-b8ed-e2ae46d96e18)
 
 2.	Relación entre precio real y precio con descuento (Dispersión)
 Se evidenció una correlación positiva clara: a mayor precio original, mayor precio con descuento. Sin embargo, también se detectaron productos de alto precio con descuentos significativos, lo que podría responder a estrategias promocionales agresivas.
+
 ![image](https://github.com/user-attachments/assets/b1f1bc31-eb36-4a1e-9bd3-c926ab172fce)
 
 3.	Distribución de calificaciones de productos (Histograma)
@@ -20,10 +22,12 @@ Dataset Ventas (CSV)
 
 1.	Ventas por línea de producto (Barras interactivas)
 “Classic Cars” es, por amplio margen, la línea con mayores ingresos, seguida por “Vintage Cars” y “Motorcycles”. Esto permite enfocar decisiones de inventario y marketing hacia las líneas más rentables.
+
 ![image](https://github.com/user-attachments/assets/8f963f3b-91bb-45bf-8010-340897668766)
 
 2.	Tendencia de ventas mensual (Línea interactiva)
 Se detectan picos de ventas recurrentes en noviembre y diciembre de cada año, lo cual sugiere una fuerte estacionalidad, posiblemente ligada a campañas navideñas o cierre de año fiscal.
+
 ![image](https://github.com/user-attachments/assets/07c495e8-184f-4706-a336-2492c6a7aca1)
 
 3.	Ventas por tamaño de trato (Barras interactivas)
