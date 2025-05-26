@@ -781,20 +781,21 @@ DEALSIZE | Texto | Tamaño del trato: Small,   Medium o Large
 
 
 
-<p class=MsoNormal><b><span lang=ES-EC>Tabla 2. Campos más relevantes del
+<p class=MsoNormal><span lang=ES-EC>Este dataset contiene un total de <b>2.823
+registros</b> relacionados con transacciones de ventas. Cada fila representa un
+ítem vendido dentro de una orden, e incluye detalles como producto, cliente,
+cantidad, precio, fecha, ubicación y tamaño del trato. Su origen simula una
+base comercial de una empresa global, permitiendo realizar análisis de ventas a
+nivel regional, por la línea de producto y comportamiento temporal.<o:p></o:p></span></p>
+
+<p class=MsoNormal><b><span lang=ES-EC>Tabla 1. Campos más relevantes del
 dataset<o:p></o:p></span></b></p>
 
-<p class=MsoNormal><span lang=ES-EC><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><span lang=ES-EC>Este dataset fue seleccionado por su valor
-en análisis de percepción de producto, estrategias de precios y comportamiento
-del consumidor en plataformas de comercio electrónico. La conversión a base de
-datos permite ejecutar consultas SQL para filtrar productos destacados,
-descuentos agresivos o patrones de reseñas.<o:p></o:p></span></p>
-
-<p class=MsoNormal><span lang=ES-EC><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><span lang=ES-EC><o:p>&nbsp;</o:p></span></p>
+<p class=MsoNormal><span lang=ES-EC>Este dataset fue elegido por su riqueza en
+variables que permiten aplicar técnicas de segmentación, análisis temporal y
+comparación entre líneas de productos. Su estructura también facilitó la
+generación de múltiples visualizaciones relevantes usando Pandas, Matplotlib y
+Bokeh.<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=ES-EC><o:p>&nbsp;</o:p></span></p>
 
