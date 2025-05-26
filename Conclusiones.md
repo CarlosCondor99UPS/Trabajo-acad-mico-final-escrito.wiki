@@ -12,6 +12,7 @@ Se evidenció una correlación positiva clara: a mayor precio original, mayor pr
 
 3.	Distribución de calificaciones de productos (Histograma)
 La mayoría de productos tienen calificaciones superiores a 4, lo que sugiere una percepción positiva general del catálogo. No obstante, también se observaron casos aislados con valoraciones bajas, útiles para análisis de calidad o reputación.
+
 ![image](https://github.com/user-attachments/assets/27ab7462-6c93-41b4-91fa-6ed7c661338f)
 
 
@@ -27,6 +28,7 @@ Se detectan picos de ventas recurrentes en noviembre y diciembre de cada año, l
 
 3.	Ventas por tamaño de trato (Barras interactivas)
 Los tratos de tamaño “Medium” representaron la mayor proporción de ingresos, seguidos por los de tipo “Small”. Esto indica que, aunque los tratos grandes son menos frecuentes, los tratos medianos son más constantes y rentables en volumen.
+
 ![image](https://github.com/user-attachments/assets/72366f87-aa97-4d66-bd37-1eeceb8e10b1)
 
 4.	Distribución de MSRP (Histograma)
